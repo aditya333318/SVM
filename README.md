@@ -1,4 +1,6 @@
-Bank Marketing Classification with SVM and Other Classifiers
+#Bank Marketing Classification with SVM and Other Classifiers
+
+
 📌 Overview
 This project compares multiple classification algorithms to predict whether a client will subscribe to a term deposit (binary target y) based on direct marketing campaign data. The goal is to evaluate model performance, handle class imbalance, and optimize hyperparameters using GridSearchCV.
 
